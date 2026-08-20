@@ -1,0 +1,19 @@
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #333333;
+}
+
+.divider {
+  margin: 32px 0;
+  border: 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

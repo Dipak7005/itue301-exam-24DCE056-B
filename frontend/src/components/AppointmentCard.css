@@ -1,0 +1,45 @@
+.appointment-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+  background-color: #ffffff;
+  max-width: 400px;
+}
+
+.appointment-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #333333;
+}
+
+.appointment-card p {
+  margin: 6px 0;
+  color: #555555;
+}
+
+.appointment-status {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  text-transform: capitalize;
+}
+
+.status-confirmed {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+.status-cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
